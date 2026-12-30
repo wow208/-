@@ -1,0 +1,100 @@
+{
+  "hand_y0": 1006,
+  "hand_y1": 1330,
+  "hand_x0": 540,
+  "hand_x1": 2000,
+  "card_width": 196,
+  "corner_w": 64,
+  "corner_h": 140,
+  "corner_dx": 3,
+  "corner_dy": 0,
+  "table_y0": 360,
+  "table_y1": 640,
+  "table_x0": 100,
+  "table_x1": 2460,
+  "btn_probe": [
+    1420,
+    890,
+    1520,
+    930
+  ],
+  "zone_left": [
+    0,
+    0,
+    1200,
+    1000
+  ],
+  "zone_center": [
+    1200,
+    0,
+    1600,
+    1000
+  ],
+  "zone_right": [
+    1600,
+    0,
+    2560,
+    1000
+  ],
+  "timer_pos": {
+    "left": [
+      586,
+      510
+    ],
+    "center": [
+      1278,
+      696
+    ],
+    "right": [
+      1974,
+      510
+    ]
+  },
+  "table_corner_w": 30,
+  "table_corner_h": 60,
+  "bottom_x0": 1130,
+  "bottom_x1": 1470,
+  "bottom_y0": 90,
+  "bottom_y1": 230,
+  "bottom_top": 99,
+  "bottom_xs": [
+    1149,
+    1234,
+    1319
+  ],
+  "bottom_card_w": 100,
+  "bottom_corner_w": 36,
+  "bottom_corner_h": 80,
+  "bottom_corner_dx": 10,
+  "bottom_corner_dy": 4,
+  "icon_left": [
+    150,
+    218,
+    284,
+    330
+  ],
+  "icon_right": [
+    1890,
+    222,
+    2004,
+    332
+  ],
+  "icon_me": [
+    40,
+    900,
+    180,
+    1010
+  ],
+  "right_play": {
+    "x0": 1820,
+    "y0": 450,
+    "pitch": 32,
+    "n": 10
+  },
+  "left_play": {
+    "x0": 556,
+    "y0": 450,
+    "pitch": 33,
+    "n": 10
+  }
+}
